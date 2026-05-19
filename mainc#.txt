@@ -1,0 +1,41 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace LanguagePreference
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            CheckLanguage();
+            Console.ReadLine();
+        }
+
+        private static void CheckLanguage()
+        {
+            Console.WriteLine("Which programming language do you like?");
+
+            string answer = Console.ReadLine();
+
+            // Check for C# (case insensitive)
+            if(answer=="C#" || answer=="c#")
+            {
+                Console.WriteLine("Great choice!");
+            }
+            // Check for PHP (case insensitive)
+            if(answer=="php" || answer=="PHP")
+            {
+                Console.WriteLine("Nice!");
+            }
+            else
+            {
+                Console.WriteLine("But C# is also great.");
+            }
+        }
+    }
+
+}
